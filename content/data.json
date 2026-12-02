@@ -1,0 +1,207 @@
+{
+  "brandName": "绿野咖啡",
+  "brandNameEn": "Green Field Coffee",
+  "slogan": "在城市中心，品尝森林的呼吸",
+  "sloganEn": "Taste the breath of the forest, in the heart of the city",
+  "heroImage": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1920&q=80",
+  "story": {
+    "eyebrow": "Our Story",
+    "title": "从豆子到杯中的森林故事",
+    "subtitle": "每一颗豆子，都来自我们亲自探访的产地。我们相信，一杯好咖啡，是土地、阳光与匠心的合奏。",
+    "paragraphs": [
+      "绿野咖啡的豆子，精选自云南高黎贡山与埃塞俄比亚耶加雪菲的高海拔庄园。我们与咖农建立长期合作，坚持公平贸易，让每一颗豆子都带着山野的气息。",
+      "从生豆到杯中，我们坚持小批量烘焙，精准掌控每一度的温度曲线，只为保留咖啡最本真的花果香气。每一批豆子，都由烘焙师亲自杯测把关。",
+      "我们想把森林的呼吸带进城市的喧嚣里。在这里，慢下来，喝一杯用心的咖啡，感受自然与时间带来的平静。"
+    ],
+    "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1000&q=80",
+    "imageCaption": "云南高黎贡山 · 咖啡庄园",
+    "features": [
+      { "title": "产地直采", "text": "深入云南与非洲产地，与咖农面对面合作。" },
+      { "title": "小批量烘焙", "text": "每周新鲜烘焙，锁住花果香气的黄金期。" },
+      { "title": "现磨现冲", "text": "吧台现磨现冲，只为每一杯的最佳风味。" }
+    ]
+  },
+  "menu": [
+    {
+      "category": "经典咖啡",
+      "categoryEn": "Classic Coffee",
+      "items": [
+        {
+          "name": "经典拿铁",
+          "nameEn": "Caffe Latte",
+          "price": "¥32",
+          "description": "丝滑奶香与浓缩咖啡的经典平衡，奶泡细腻绵密。",
+          "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["无糖", "三分糖", "五分糖", "七分糖", "全糖"]
+        },
+        {
+          "name": "卡布奇诺",
+          "nameEn": "Cappuccino",
+          "price": "¥32",
+          "description": "绵密奶泡，咖啡与奶香层次分明，口感轻盈。",
+          "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["无糖", "三分糖", "五分糖", "七分糖", "全糖"]
+        },
+        {
+          "name": "焦糖玛奇朵",
+          "nameEn": "Caramel Macchiato",
+          "price": "¥38",
+          "description": "香草糖浆与焦糖交织，甜而不腻，风味浓郁。",
+          "image": "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["三分糖", "五分糖", "七分糖", "全糖"]
+        },
+        {
+          "name": "燕麦拿铁",
+          "nameEn": "Oat Latte",
+          "price": "¥36",
+          "description": "燕麦奶的谷物香与坚果调温柔融合，柔和顺滑。",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["无糖", "三分糖", "五分糖", "七分糖", "全糖"]
+        }
+      ]
+    },
+    {
+      "category": "生椰 & 特调",
+      "categoryEn": "Coconut & Specials",
+      "items": [
+        {
+          "name": "生椰拿铁",
+          "nameEn": "Coconut Latte",
+          "price": "¥36",
+          "description": "椰香与浓缩的清新碰撞，冰饮更清爽，人气之选。",
+          "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["无糖", "三分糖", "五分糖", "七分糖", "全糖"]
+        },
+        {
+          "name": "生椰抹茶",
+          "nameEn": "Coconut Matcha",
+          "price": "¥36",
+          "description": "抹茶微苦与椰香交织，回味清新不腻口。",
+          "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["冷"],
+          "sugar": ["无糖", "三分糖", "五分糖", "七分糖"]
+        },
+        {
+          "name": "桂花拿铁",
+          "nameEn": "Osmanthus Latte",
+          "price": "¥36",
+          "description": "秋日桂花香融入奶咖，温柔清甜，季节限定。",
+          "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["三分糖", "五分糖", "七分糖", "全糖"]
+        },
+        {
+          "name": "抹茶拿铁",
+          "nameEn": "Matcha Latte",
+          "price": "¥34",
+          "description": "宇治抹茶的微苦与奶香平衡，入口细腻。",
+          "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["无糖", "三分糖", "五分糖", "七分糖", "全糖"]
+        }
+      ]
+    },
+    {
+      "category": "黑咖啡 & 手冲",
+      "categoryEn": "Black & Pour Over",
+      "items": [
+        {
+          "name": "经典美式",
+          "nameEn": "Americano",
+          "price": "¥28",
+          "description": "干净清爽，尾韵带一丝可可与焦糖。",
+          "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热", "冷"],
+          "sugar": ["无糖", "三分糖", "五分糖", "七分糖"]
+        },
+        {
+          "name": "冷萃咖啡",
+          "nameEn": "Cold Brew",
+          "price": "¥32",
+          "description": "低温慢萃 18 小时，果香明亮，口感圆润。",
+          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["冷"],
+          "sugar": ["无糖", "三分糖", "五分糖"]
+        },
+        {
+          "name": "手冲 · 耶加雪菲",
+          "nameEn": "Pour Over · Yirgacheffe",
+          "price": "¥42",
+          "description": "柑橘与茉莉花香，明亮酸质，回甘悠长。",
+          "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=800&q=80",
+          "temperature": ["热"],
+          "sugar": []
+        }
+      ]
+    },
+    {
+      "category": "甜点 & 烘焙",
+      "categoryEn": "Desserts & Bakery",
+      "items": [
+        {
+          "name": "经典提拉米苏",
+          "nameEn": "Tiramisu",
+          "price": "¥38",
+          "description": "手指饼干浸润咖啡酒，马斯卡彭轻盈绵密。",
+          "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80",
+          "temperature": [],
+          "sugar": []
+        },
+        {
+          "name": "黄油可颂",
+          "nameEn": "Butter Croissant",
+          "price": "¥26",
+          "description": "层层酥脆，黄油香气浓郁，现烤出炉。",
+          "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+          "temperature": [],
+          "sugar": []
+        },
+        {
+          "name": "巴斯克芝士蛋糕",
+          "nameEn": "Basque Cheesecake",
+          "price": "¥32",
+          "description": "焦香外皮，内里湿润绵密，入口即化。",
+          "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+          "temperature": [],
+          "sugar": []
+        }
+      ]
+    }
+  ],
+  "space": [
+    { "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80", "caption": "临街落地窗 · 阳光位" },
+    { "image": "https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=80", "caption": "吧台 · 手冲区" },
+    { "image": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=80", "caption": "绿植环绕的角落" },
+    { "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80", "caption": "原木桌椅 · 暖光" },
+    { "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80", "caption": "静谧阅读区" }
+  ],
+  "reviews": [
+    {
+      "name": "林晓",
+      "text": "店里的手冲咖啡风味层次很丰富，环境安静又舒服，是周末放松的首选。服务也很贴心。",
+      "rating": 5
+    },
+    {
+      "name": "王先生",
+      "text": "燕麦拿铁口感顺滑，甜度刚好。店员很专业，会耐心介绍每一款豆子，体验感满分。",
+      "rating": 5
+    },
+    {
+      "name": "陈小姐",
+      "text": "空间设计很有格调，拍照特别出片。提拉米苏和可颂都很惊艳，值得专程来一趟。",
+      "rating": 5
+    }
+  ],
+  "store": {
+    "address": "上海市静安区梧桐路 88 号 1F",
+    "hours": "周一至周五 08:00 - 21:00\n周末及节假日 09:00 - 22:00",
+    "phone": "021-8888-6666",
+    "mapLink": "https://maps.google.com/?q=绿野咖啡"
+  },
+  "copyright": "© 2026 绿野咖啡 Green Field Coffee · 保留所有权利"
+}

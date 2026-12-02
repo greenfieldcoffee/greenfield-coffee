@@ -1,0 +1,177 @@
+# Decap CMS 后台配置文件
+# 后端：通过 Netlify Identity 的 Git Gateway 认证，保存到 Git 仓库
+backend:
+  name: git-gateway
+  branch: main # 部署使用的 Git 分支，按需修改
+
+# 媒体上传目录（相对项目根）与公开访问路径
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+# 内容集合
+collections:
+  - name: "site"
+    label: "网站内容"
+    files:
+      - name: "siteContent"
+        label: "网站内容"
+        file: "content/data.json"
+        format: "json"
+        fields:
+          # ===== 品牌 / 首屏 =====
+          - label: "品牌名"
+            name: "brandName"
+            widget: "string"
+
+          - label: "品牌英文名"
+            name: "brandNameEn"
+            widget: "string"
+
+          - label: "Slogan"
+            name: "slogan"
+            widget: "string"
+
+          - label: "英文 Slogan"
+            name: "sloganEn"
+            widget: "string"
+
+          - label: "首屏背景图"
+            name: "heroImage"
+            widget: "image"
+            choose_url: true
+
+          # ===== 品牌故事 =====
+          - label: "品牌故事"
+            name: "story"
+            widget: "object"
+            fields:
+              - label: "英文小标"
+                name: "eyebrow"
+                widget: "string"
+              - label: "标题"
+                name: "title"
+                widget: "string"
+              - label: "副标题"
+                name: "subtitle"
+                widget: "string"
+              - label: "正文段落"
+                name: "paragraphs"
+                widget: "list"
+                fields:
+                  - label: "段落"
+                    name: "paragraph"
+                    widget: "text"
+              - label: "配图"
+                name: "image"
+                widget: "image"
+                choose_url: true
+              - label: "配图说明"
+                name: "imageCaption"
+                widget: "string"
+              - label: "特色亮点"
+                name: "features"
+                widget: "list"
+                fields:
+                  - label: "标题"
+                    name: "title"
+                    widget: "string"
+                  - label: "说明"
+                    name: "text"
+                    widget: "string"
+
+          # ===== 招牌菜单（按分类分组） =====
+          - label: "招牌菜单"
+            name: "menu"
+            widget: "list" # 分类，可无限添加
+            fields:
+              - label: "分类名称"
+                name: "category"
+                widget: "string"
+              - label: "分类英文名"
+                name: "categoryEn"
+                widget: "string"
+              - label: "菜品"
+                name: "items"
+                widget: "list" # 该分类下的菜品，可无限添加
+                fields:
+                  - label: "名称"
+                    name: "name"
+                    widget: "string"
+                  - label: "英文名"
+                    name: "nameEn"
+                    widget: "string"
+                  - label: "价格"
+                    name: "price"
+                    widget: "string"
+                  - label: "描述"
+                    name: "description"
+                    widget: "text"
+                  - label: "图片"
+                    name: "image"
+                    widget: "image"
+                    choose_url: true
+                  - label: "温度选项（可多选）"
+                    name: "temperature"
+                    widget: "select"
+                    multiple: true
+                    options: ["热", "冷"]
+                  - label: "糖度选项（可多选）"
+                    name: "sugar"
+                    widget: "select"
+                    multiple: true
+                    options: ["无糖", "三分糖", "五分糖", "七分糖", "全糖"]
+
+          # ===== 环境空间 =====
+          - label: "环境空间照片"
+            name: "space"
+            widget: "list"
+            fields:
+              - label: "图片"
+                name: "image"
+                widget: "image"
+                choose_url: true
+              - label: "说明"
+                name: "caption"
+                widget: "string"
+
+          # ===== 顾客评价 =====
+          - label: "顾客评价"
+            name: "reviews"
+            widget: "list"
+            fields:
+              - label: "顾客名"
+                name: "name"
+                widget: "string"
+              - label: "评价内容"
+                name: "text"
+                widget: "text"
+              - label: "评分（1-5）"
+                name: "rating"
+                widget: "number"
+                value_type: "int"
+                min: 1
+                max: 5
+                default: 5
+
+          # ===== 门店信息 =====
+          - label: "门店信息"
+            name: "store"
+            widget: "object"
+            fields:
+              - label: "地址"
+                name: "address"
+                widget: "string"
+              - label: "营业时间"
+                name: "hours"
+                widget: "text"
+              - label: "联系电话"
+                name: "phone"
+                widget: "string"
+              - label: "地图链接"
+                name: "mapLink"
+                widget: "string"
+
+          # ===== 版权 =====
+          - label: "版权信息"
+            name: "copyright"
+            widget: "string"
